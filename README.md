@@ -10,7 +10,5 @@
 - RAG aur automation
 
 ## Progress
-- [x] Hafte 1-2: AI ki neev
+- [x] Hafte 1-2: AI ki neev (basics)
 - [ ] Hafte 3-4: Padhai aur coding mein AI
- uses
--[] Hafte 3-4: Padhai aur coding me AI
