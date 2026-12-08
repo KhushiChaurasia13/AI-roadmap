@@ -11,4 +11,4 @@
 
 ## Progress
 - [x] Hafte 1-2: AI ki neev (basics)
-- [ ] Hafte 3-4: Padhai aur coding mein AI
+- [ ] Hafte 3-4: Padhai aur coding me ai
