@@ -13,3 +13,4 @@
 - [x] Hafte 1-2: AI ki neev
 - [ ] Hafte 3-4: Padhai aur coding mein AI
  uses
+-[] Hafte 3-4: Padhai aur coding me AI
