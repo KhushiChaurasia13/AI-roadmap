@@ -12,3 +12,4 @@
 ## Progress
 - [x] Hafte 1-2: AI ki neev
 - [ ] Hafte 3-4: Padhai aur coding mein AI
+ uses
