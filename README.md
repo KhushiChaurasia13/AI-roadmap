@@ -1,4 +1,4 @@
-# nya badlav
+# ek aur
 
 12 hafte ka AI seekhne ka safar.
 
