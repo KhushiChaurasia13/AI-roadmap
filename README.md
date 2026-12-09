@@ -1,4 +1,4 @@
-# AI-roadmap(Main wala)
+# nya badlav
 
 12 hafte ka AI seekhne ka safar.
 
