@@ -1,4 +1,4 @@
-# ek aur
+# kuch aur
 
 12 hafte ka AI seekhne ka safar.
 
